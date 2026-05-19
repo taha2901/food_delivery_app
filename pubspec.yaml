@@ -1,0 +1,88 @@
+name: food_delivery
+description: Food Delivery Customer App — Flutter Portfolio Project
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management — MVVM with ChangeNotifier
+  # لما تضيف Cubit: استبدل provider بـ flutter_bloc
+  provider: ^6.1.2
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # Network
+  dio: ^5.4.3
+  retrofit: ^4.1.0                  # لما تضيف API حقيقي
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.0.0
+
+  # Firebase — Real-time Chat + Notifications + Auth
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5          # Chat
+  firebase_messaging: ^14.9.0      # Push Notifications
+
+  # Maps & Location
+  google_maps_flutter: ^2.6.1
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+
+  # Payment
+  # flutter_stripe: ^10.1.1           # Stripe (disabled temporarily for Android build)
+  flutter_dotenv: ^5.0.2
+  # أو: paymob_payment: ^1.0.0     # Paymob للـ Egypt
+
+  # UI Utilities
+  cached_network_image: ^3.3.1      # بديل AppNetworkImage الـ custom
+  shimmer: ^3.0.0                   # بديل AppShimmer الـ custom
+  smooth_page_indicator: ^1.1.0
+  flutter_svg: ^2.0.10+1
+  lottie: ^3.1.0                    # Animations
+
+  # Utils
+  intl: ^0.19.0
+  equatable: ^2.0.5
+  flutter_bloc: ^9.1.1
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+  flutter_stripe: ^12.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.9
+  retrofit_generator: ^8.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+
+# Launcher icons and native splash configuration.
+# Note: flutter_launcher_icons and flutter_native_splash do not accept SVG inputs.
+# Export a square PNG at 1024x1024 to assets/icons/app_icon.png then run the
+# commands shown in the README snippet below.
+flutter_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/app_icon.png
+
+flutter_native_splash:
+  color: "#FF5722"
+  image: assets/icons/app_icon.png
+  android: true
+  ios: true
+  web: false

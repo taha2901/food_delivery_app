@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471463146449",
+    "project_id": "nomnom-50227",
+    "storage_bucket": "nomnom-50227.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471463146449:android:239df744f811308baba6f0",
+        "android_client_info": {
+          "package_name": "com.example.food_delivery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0ApowgVWEfjSXBvvENQwt_OJmFSsbBuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
